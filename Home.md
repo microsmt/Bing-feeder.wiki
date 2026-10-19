@@ -1,1 +1,1 @@
-Welcome to the Bing-feeder wiki!
+# Welcome to the Bing-feeder wiki!
