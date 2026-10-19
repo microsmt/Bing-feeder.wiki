@@ -1,1 +1,0 @@
-Bing Feeder Installation Manual
