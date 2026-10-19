@@ -1,3 +1,3 @@
 # Bing-feeder Documentation
-## Bing-feeder Documentation1
-### Bing-feeder Documentation2
+## Bing-feeder V3
+### Bing-feeder V485
