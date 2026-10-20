@@ -1,2 +1,4 @@
 # Introduction
-Bing Feeder V485 is an enhanced version of V3, featuring communication over the RS485 bus, which saves a great deal of wiring.  Supports up to 99 addresses.
+Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 version:
+1. RS485 bus is used for communication between the feeder controller and feeders. It saves a lot of cables, making the feeder system much more convenient and tidy.
+2. An LED digital tube display is used to show the feeder address and step count, which is very intuitive. The V485 supports up to 99 feeder addresses and a maximum of 99 forward steps per trigger.
