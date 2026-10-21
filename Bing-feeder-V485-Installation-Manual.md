@@ -26,6 +26,11 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 8. Bing feeder 8mm-V485 trigger cover, Qty: 1
 9. Spool hook (A version), Qty: 1
 10. Switching trigger, Qty: 1
+11. 0.7m-10W-13L worm, Qty: 1
+12. 0.7m-15T-6mm gear, Qty: 1
+13. 0.7m-16T-6mm gear, Qty: 1
+14. 16T gear bracket, Qty: 1
+15. Bing feeder-V485 Worm motor support, Qty: 1
 
 
 # Assembly
