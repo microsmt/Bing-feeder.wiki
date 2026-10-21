@@ -35,7 +35,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 ### Parts List
 
 ## 45T  gear- with  4-9-4（684ZZ)  bearing
-![alt](https://github.com/microsmt/picture/blob/main/45T%20%20gear-%20with%20%204-9-4%EF%BC%88684ZZ)%20%20bearing-800-1.jpg)
+![alt](https://github.com/microsmt/picture/blob/main/gear-45-bearing-800-1.jpg)
 
 # Assembly
 # Electrical connections
