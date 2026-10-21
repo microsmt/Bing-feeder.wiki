@@ -11,3 +11,5 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-1.jpg)
 
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-2.jpg)
+
+# Step 1: 3D print all the parts
