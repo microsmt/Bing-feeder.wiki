@@ -30,6 +30,9 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 14. 16T gear bracket, Qty: 1
 15. Bing feeder-V485 Worm motor support, Qty: 1
 
+## 12/16/24mm  feeder
+### Parts List
+
 
 # Assembly
 # Electrical connections
