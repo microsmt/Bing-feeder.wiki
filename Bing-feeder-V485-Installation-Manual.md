@@ -15,3 +15,4 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 # 3D‑printed parts
 # Assembly
 # Electrical connections
+# Controller and Bus PCB
