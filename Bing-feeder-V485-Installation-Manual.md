@@ -16,6 +16,16 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 * 8mm  feeder
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-3.jpg)
 * Parts List
+1. 45T gear, Qty: 1
+2. 55T gear, Qty: 1
+3. Bing feeder 8mm-V485 Spring support plate, Qty: 1
+4. Bing feeder 8mm-V485 tape cover, Qty: 1
+5. Bing feeder 8mm-V485 main, Qty: 1
+6. Bing feeder 8mm-V485 PCB cover, Qty: 1
+7. Bing feeder 8mm-V485 Sprocket cover, Qty: 1
+8. Bing feeder 8mm-V485 trigger cover, Qty: 1
+9. Spool hook (A version), Qty: 1
+10. Switching trigger, Qty: 1
 
 
 # Assembly
