@@ -31,6 +31,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 15. Bing feeder-V485 Worm motor support, Qty: 1
 
 ## 12/16/24mm  feeder
+![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-4.jpg)
 ### Parts List
 
 
