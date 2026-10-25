@@ -67,7 +67,12 @@ If the spring fails to pop up, it is caused by excessive friction. Use a screwdr
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-2.jpg" width="800" alt="alt">
 <br> 
 
+3. Install the sprocket.
+<br> 
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-3.jpg" width="800" alt="alt">
+
 ## Assembly of the `12/16/24mm Feeder
+
 # Electrical connections
 # Controller and Bus PCB
 # Wireless Controller (Optional)
