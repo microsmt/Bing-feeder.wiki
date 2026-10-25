@@ -57,7 +57,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 1. Start assembling the spring platform. 
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-1.jpg" width="800" alt="alt">
 
-<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-11.1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-11-2.jpg" width="800" alt="alt">
 <br>
 <br>
 2. Install the  feed N30 motor.
