@@ -55,7 +55,6 @@ The 45T gear is available in a bearing-equipped version. Both versions work prop
 # Assembly
 ## Assembly of the 8mm Feeder
 <br>
-<br>
 1. Start assembling the spring platform. 
 <br>
 Prepare the following parts and assemble them.
