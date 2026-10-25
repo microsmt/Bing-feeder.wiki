@@ -50,6 +50,8 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 ![alt](https://github.com/microsmt/picture/blob/main/gear-45-bearing-800-1.jpg)
 
 # Assembly
+## 8mm  feeder
+
 # Electrical connections
 # Controller and Bus PCB
 # Wireless Controller (Optional)
