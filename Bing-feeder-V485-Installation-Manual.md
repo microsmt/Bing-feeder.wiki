@@ -64,8 +64,8 @@ Prepare the following parts and assemble them.
 If the spring fails to pop up, it is caused by excessive friction. Use a screwdriver to pry the 3*20  iron rod  at an angle.
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-9.jpg" width="800" alt="alt">
 <br>
-2. Start assembling the spring platform. 
-<br> Install the  feed N30 motor.
+2. Install the  feed N30 motor.
+<br> 
 
 ## Assembly of the `12/16/24mm Feeder
 # Electrical connections
