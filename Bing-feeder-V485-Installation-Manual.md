@@ -51,7 +51,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 
 # Assembly
 ## Assembly of the 8mm Feeder
-* Prepare the following parts.
+1. Prepare the following parts.
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-7.jpg)
 ## Assembly of the `12/16/24mm Feeder
 # Electrical connections
