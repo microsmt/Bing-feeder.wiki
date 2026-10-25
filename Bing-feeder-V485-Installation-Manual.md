@@ -62,7 +62,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 <br>
 2. Install the  feed N30 motor.
 <br> 
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-10.1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261021-800-10.1.jpg" width="800" alt="alt">
 <br> 
 
 
