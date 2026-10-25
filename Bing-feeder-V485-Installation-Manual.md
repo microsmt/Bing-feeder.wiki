@@ -11,7 +11,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-2.jpg)
 
 # 3D‑printed parts
-## 8mm  feeder
+## 3D parts 8mm  feeder
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-4.1.jpg)
 ### Parts List
 1. 45T gear, Qty: 1
@@ -30,7 +30,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 14. 16T gear bracket, Qty: 1
 15. Bing feeder-V485 Worm motor support, Qty: 1
 
-## 12/16/24mm  feeder
+## 3D parts 12/16/24mm  feeder
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-5.jpg)
 ### Parts List
 1. 12mm-Switch cover.STEP
