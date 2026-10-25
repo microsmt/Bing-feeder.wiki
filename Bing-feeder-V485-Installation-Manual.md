@@ -4,15 +4,15 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 2. An LED digital tube display is used to show the feeder address and step count, which is very intuitive. The V485 supports up to 99 feeder addresses and a maximum of 99 forward steps per trigger.
 3.The V485 version no longer uses the MEGA2560 as the feeder controller. Instead, it uses the ESP32-C3. You can also network two ESP32-C3 modules via the ESP-NOW wireless communication protocol to realize remote control of the feeders within 10 meters.
 ## Finished feeder
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-0.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-0.jpg" width="800" alt="alt">
 
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-1.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-1.jpg" width="800" alt="alt">
 
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-2.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-2.jpg" width="800" alt="alt">
 
 # 3D‑printed parts
 ## 3D parts  of  8-2/4mm  feeder
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-4.1.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-4.1.jpg" width="800" alt="alt">
 ### Parts List
 1. 45T gear, Qty: 1
 2. 55T gear, Qty: 1
@@ -31,7 +31,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 15. Bing feeder-V485 Worm motor support, Qty: 1
 
 ## 3D parts of 12/16/24mm  feeder
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-5.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-5.jpg" width="800" alt="alt">
 ### Parts List
 1. 12mm-Switch cover.STEP
 2. 12mm-Switching trigger.STEP
@@ -47,14 +47,14 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 12. V485-12mm-Worm motor support.STEP
 
 * The 45T gear is available in a bearing-equipped version. Both versions work properly; obviously, the bearing version runs more smoothly.
-![alt](https://github.com/microsmt/picture/blob/main/gear-45-bearing-800-1.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/gear-45-bearing-800-1.jpg" width="800" alt="alt">
 
 # Assembly
 ## Assembly of the 8mm Feeder
 1. Start assembling the spring platform. \
 Prepare the following parts and assemble them.
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-7.jpg)
-![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-8.jpg)
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-7.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-8.jpg" width="800" alt="alt">
 If the spring fails to pop up, it is caused by excessive friction. Use a screwdriver to pry the 3*20  iron rod  at an angle.
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-9.jpg" width="800" alt="alt">
 
