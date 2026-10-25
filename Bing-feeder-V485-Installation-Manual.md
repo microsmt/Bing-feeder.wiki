@@ -48,14 +48,12 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 11. 12mm-0.7m-16T-10mm-gear.STEP
 12. V485-12mm-Worm motor support.STEP
 <br>
-<br>
 The 45T gear is available in a bearing-equipped version. Both versions work properly; obviously, the bearing version runs more smoothly.
 <img src="https://github.com/microsmt/picture/raw/main/gear-45-bearing-800-1.jpg" width="800" alt="alt">
 
 # Assembly
 ## Assembly of the 8mm Feeder
 1. Start assembling the spring platform. 
-<br>
 <br>
  Prepare the following parts and assemble them.
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-7.jpg" width="800" alt="alt">
