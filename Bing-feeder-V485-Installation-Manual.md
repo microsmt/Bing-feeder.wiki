@@ -80,7 +80,9 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-33.jpg" width="800" alt="alt">
 <br> 
-
+6. Install the Switching trigger.
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-34.jpg" width="800" alt="alt">
+<br> 
 
 ## Assembly of the `12/16/24mm Feeder
 
