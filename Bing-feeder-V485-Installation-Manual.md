@@ -59,7 +59,7 @@ The 45T gear is available in a bearing-equipped version. Both versions work prop
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-1.jpg" width="800" alt="alt">
 <br>
 If the spring fails to pop up, it is caused by excessive friction. Use a screwdriver to pry the 3*20  iron rod  at an angle.
-<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-9.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-11.jpg" width="800" alt="alt">
 <br>
 <br>
 2. Install the  feed N30 motor.
