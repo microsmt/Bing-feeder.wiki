@@ -55,7 +55,8 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 Prepare the following parts and assemble them.
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-7.jpg)
 ![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-8.jpg)
-
+If the spring fails to pop up, it is caused by excessive friction. Use a screwdriver to pry the 3*20  iron rod  at an angle.
+![alt](https://github.com/microsmt/picture/blob/main/V485-20261021-800-9.jpg)
 
 
 ## Assembly of the `12/16/24mm Feeder
