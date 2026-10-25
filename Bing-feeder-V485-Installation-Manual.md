@@ -49,6 +49,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 12. V485-12mm-Worm motor support.STEP
 <br>
 The 45T gear is available in a bearing-equipped version. Both versions work properly; obviously, the bearing version runs more smoothly.
+
 <img src="https://github.com/microsmt/picture/raw/main/gear-45-bearing-800-1.jpg" width="800" alt="alt">
 
 # Assembly
