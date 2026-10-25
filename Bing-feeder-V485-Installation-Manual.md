@@ -78,7 +78,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-31.jpg" width="800" alt="alt">
 <br> 
 How to  change  tape
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-32.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-33.jpg" width="800" alt="alt">
 <br> 
 
 
