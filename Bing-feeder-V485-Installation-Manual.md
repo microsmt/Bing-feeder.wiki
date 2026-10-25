@@ -13,6 +13,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 # 3D‑printed parts
 ## 3D parts  of  8-2/4mm  feeder
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-4.1.jpg" width="800" alt="alt">
+
 ### Parts List
 1. 45T gear, Qty: 1
 2. 55T gear, Qty: 1
@@ -32,6 +33,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 
 ## 3D parts of 12/16/24mm  feeder
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-5.jpg" width="800" alt="alt">
+
 ### Parts List
 1. 12mm-Switch cover.STEP
 2. 12mm-Switching trigger.STEP
