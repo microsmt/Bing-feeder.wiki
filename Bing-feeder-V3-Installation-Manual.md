@@ -5,7 +5,7 @@
 ## Finished feeder
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 
-<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2602.jpg" width="800" alt="alt">
 
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-2.jpg" width="800" alt="alt">
 
