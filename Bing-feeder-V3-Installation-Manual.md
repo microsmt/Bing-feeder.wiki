@@ -5,9 +5,9 @@
 ## Finished feeder
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2605.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2605.jepg" width="800" alt="alt">
 
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2606.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2606.jepg" width="800" alt="alt">
 
 # 3D‑printed parts
 ## 3D parts  of  8-2/4mm  feeder
