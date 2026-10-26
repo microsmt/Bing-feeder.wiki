@@ -54,9 +54,9 @@
 ## Assembly of the 8mm Feeder
 <br>
 1. Start assembling the spring platform. 
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2611.jpeg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2613.jpeg" width="800" alt="alt">
 
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2612.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2613.jpg" width="800" alt="alt">
 <br>
 <br>
 2. Install the  feed N30 motor.
