@@ -4,7 +4,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 2. An LED digital tube display is used to show the feeder address and step count, which is very intuitive. The V485 supports up to 99 feeder addresses and a maximum of 99 forward steps per trigger.
 3.The V485 version no longer uses the MEGA2560 as the feeder controller. Instead, it uses the ESP32-C3. You can also network two ESP32-C3 modules via the ESP-NOW wireless communication protocol to realize remote control of the feeders within 10 meters.
 ## Finished feeder
-<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-0.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-1.jpg" width="800" alt="alt">
 
