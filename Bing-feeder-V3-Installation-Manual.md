@@ -31,7 +31,7 @@
 15. Bing feeder-V3 Worm motor support, Qty: 1
 
 ## 3D parts of 12/16/24mm  feeder
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2610.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2609.jpg" width="800" alt="alt">
 
 ### Parts List
 1. 12mm-Switch cover.STEP
@@ -48,7 +48,7 @@
 12. V485-12mm-Worm motor support.STEP
 <br>
 <br>
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2608.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2610.jpg" width="800" alt="alt">
 
 # Assembly
 ## Assembly of the 8mm Feeder
