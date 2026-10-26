@@ -1,8 +1,6 @@
 # Introduction
-Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 version:
-1. RS485 bus is used for communication between the feeder controller and feeders. It saves a lot of cables, making the feeder system much more convenient and tidy.
-2. An LED digital tube display is used to show the feeder address and step count, which is very intuitive. The V485 supports up to 99 feeder addresses and a maximum of 99 forward steps per trigger.
-3.The V485 version no longer uses the MEGA2560 as the feeder controller. Instead, it uses the ESP32-C3. You can also network two ESP32-C3 modules via the ESP-NOW wireless communication protocol to realize remote control of the feeders within 10 meters.
+Bing feeder V3 is a closed-loop transmission system. It uses the EESX676 photoelectric position switch to determine the sprocket position. All transmission errors during the gear set drive are eliminated at the final step and will not accumulate. Therefore, its precision is sufficient to support feeding 0201 resistors and capacitors.
+1. RS485 bus is used for communication between the feeder controller and feeders. It saves a lot of cables, making the feeder system much more convenient 
 ## Finished feeder
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 
