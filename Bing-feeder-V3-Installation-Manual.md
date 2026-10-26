@@ -16,19 +16,19 @@
 ### Parts List
 1. 45T gear, Qty: 1
 2. 55T gear, Qty: 1
-3. Bing feeder 8mm-V485 Spring support plate, Qty: 1
-4. Bing feeder 8mm-V485 tape cover, Qty: 1
-5. Bing feeder 8mm-V485 main, Qty: 1
-6. Bing feeder 8mm-V485 PCB cover, Qty: 1
-7. Bing feeder 8mm-V485 Sprocket cover, Qty: 1
-8. Bing feeder 8mm-V485 trigger cover, Qty: 1
+3. Bing feeder 8mm-V3 Spring support plate, Qty: 1
+4. Bing feeder 8mm-V3 tape cover, Qty: 1
+5. Bing feeder 8mm-V3 main, Qty: 1
+6. Bing feeder 8mm-V3 PCB cover, Qty: 1
+7. Bing feeder 8mm-V3 Sprocket cover, Qty: 1
+8. Bing feeder 8mm-V3 trigger cover, Qty: 1
 9. Spool hook (A version), Qty: 1
 10. Switching trigger, Qty: 1
 11. 0.7m-10W-13L worm, Qty: 1
 12. 0.7m-15T-6mm gear, Qty: 1
 13. 0.7m-16T-6mm gear, Qty: 1
 14. 16T gear bracket, Qty: 1
-15. Bing feeder-V485 Worm motor support, Qty: 1
+15. Bing feeder-V3 Worm motor support, Qty: 1
 
 ## 3D parts of 12/16/24mm  feeder
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-5.jpg" width="800" alt="alt">
