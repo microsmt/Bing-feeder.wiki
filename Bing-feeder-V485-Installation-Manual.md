@@ -97,7 +97,7 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-38.jpg" width="800" alt="alt">
 <br> 
 
-## Electrical connection
+## Electrical connection  8mm.
 
 1. Install electronic components.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-39.jpg" width="800" alt="alt">
