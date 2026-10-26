@@ -48,7 +48,7 @@
 12. V485-12mm-Worm motor support.STEP
 <br>
 <br>
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2610.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/gear-45-bearing-800-1.2.jpg" width="800" alt="alt">
 
 # Assembly
 ## Assembly of the 8mm Feeder
