@@ -99,6 +99,9 @@ How to  replace  tape
 
 ## Electrical connection
 
+1. Install electronic components.
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-39.jpg" width="800" alt="alt">
+<br> 
 
 ##  Assembly of the `12/16/24mm Feeder
 
