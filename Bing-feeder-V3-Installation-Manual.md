@@ -1,7 +1,6 @@
 # Introduction
-Bing feeder V3 is a closed-loop transmission system. It uses the EESX676 photoelectric position switch to determine the sprocket position. All transmission errors during the gear set drive are eliminated at the final step and will not accumulate. Therefore, its precision is sufficient to support feeding 0201 resistors and capacitors.
-1. RS485 bus is used for communication between the feeder controller and feeders. It saves a lot of cables, making the feeder system much more convenient 
-## Finished feeder
+1. Bing feeder V3 is a closed-loop transmission system. It uses the EESX676 photoelectric position switch to determine the sprocket position. All transmission errors during the gear set drive are eliminated at the final step and will not accumulate. Therefore, its precision is sufficient to support feeding 0201 resistors and capacitors.
+2. it uses a simple high-level pulse trigger, so it can be directly controlled via OpenPnP’s ReferenceAutoFeeder. Therefore, it is suitable for all types of PNP machines.
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2601.jpg" width="800" alt="alt">
 
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-1.jpg" width="800" alt="alt">
