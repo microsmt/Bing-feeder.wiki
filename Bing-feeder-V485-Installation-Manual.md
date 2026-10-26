@@ -108,7 +108,7 @@ How to  replace  tape
 <br> 
 
 ##  Assembly of the `12/16/24mm Feeder
-## Electrical connection  12/16/24mmmm
+## Electrical connection  12mm
 
 # Controller and Bus PCB
 # Wireless Controller (Optional)
