@@ -11,7 +11,7 @@
 
 # 3D‑printed parts
 ## 3D parts  of  8-2/4mm  feeder
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2607.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2609.jpg" width="800" alt="alt">
 
 ### Parts List
 1. 45T gear, Qty: 1
@@ -31,7 +31,7 @@
 15. Bing feeder-V3 Worm motor support, Qty: 1
 
 ## 3D parts of 12/16/24mm  feeder
-<img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-5.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2610.jpg" width="800" alt="alt">
 
 ### Parts List
 1. 12mm-Switch cover.STEP
