@@ -84,7 +84,7 @@ How to  replace  tape
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2630.jpg" width="800" alt="alt">
 <br>
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-36.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2631.jpg" width="800" alt="alt">
 <br>
 8. Install the spool-hook-A.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-37.jpg" width="800" alt="alt">
