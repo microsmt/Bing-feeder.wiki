@@ -67,7 +67,7 @@
 <br> 
 
 4. Install the 55T and  18T gear.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-30.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2625.jpg" width="800" alt="alt">
 <br> 
 
 5. Install the tape cover.
