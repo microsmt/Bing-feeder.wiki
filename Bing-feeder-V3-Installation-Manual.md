@@ -96,7 +96,7 @@ How to  replace  tape
 ## Electrical connection  8mm
 
 1. Install electronic components.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-39.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2634.jpg" width="800" alt="alt">
 <br> 
 
 2. wire connection.
