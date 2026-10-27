@@ -77,7 +77,7 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2627.jpg" width="800" alt="alt">
 <br> 
 6. Install the Switching trigger.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-34.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2628.jpg" width="800" alt="alt">
 <br> 
 
 7. Start assembling the film peeler.
