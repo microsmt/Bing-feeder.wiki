@@ -71,7 +71,7 @@
 <br> 
 
 5. Install the tape cover.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-31.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2626.jpg" width="800" alt="alt">
 <br> 
 How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-33.jpg" width="800" alt="alt">
