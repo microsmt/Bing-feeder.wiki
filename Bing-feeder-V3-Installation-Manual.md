@@ -100,7 +100,7 @@ How to  replace  tape
 <br> 
 
 2. wire connection.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-41.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2635.jpg" width="800" alt="alt">
 <br> 
 
 ##  Assembly of the `12/16/24mm Feeder
