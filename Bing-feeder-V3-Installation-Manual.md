@@ -90,7 +90,7 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2632.jpg" width="800" alt="alt">
 <br> 
 9. Install the magnets.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-38.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2633.jpg" width="800" alt="alt">
 <br> 
 
 ## Electrical connection  8mm
