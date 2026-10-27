@@ -63,7 +63,7 @@
 
 
 3. Install the sprocket.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-4-1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2622.jpg" width="800" alt="alt">
 <br> 
 
 4. Install the 55T and  18T gear.
