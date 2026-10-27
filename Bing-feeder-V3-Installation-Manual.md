@@ -58,7 +58,7 @@
 <br>
 2. Install the  feed N30 motor.
 <br> 
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261021-800-10.1.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2619.jpg" width="800" alt="alt">
 <br> 
 
 
