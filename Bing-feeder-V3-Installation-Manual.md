@@ -134,7 +134,7 @@ How to  replace  tape
 
 ## Step 1 
 Short press Button 1 (<1s): feeder advances once.\
-Long press Button 1 (>3s): LED fast blinks, enter step setting mode. Short press (less than 1 second): the sprocket alternates between advancing 1 step and 2 steps each time.
+Long press Button 1 (>3s): LED fast blinks, enter step setting mode. Short press (less than 1 second): the sprocket alternates between advancing 1 step and 2 steps each time.\
 Long press Button 1 (>3s) again: exit setting mode.
 <br>
 <br> 
