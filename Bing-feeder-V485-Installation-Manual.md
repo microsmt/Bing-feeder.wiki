@@ -165,6 +165,6 @@ Long press Button 2 (>3s) again: exit setting mode.
 
 ## Step 2 
 Connect the expansion board to 7V DC power first, then connect the USB port of ESP32-C3 to the computer. (Note: If the sequence is reversed, the ESP32-C3 will not start up; its operation indicator will stay on steadily instead of blinking slowly.)
-<img src="https://github.com/microsmt/picture/blob/main/V485-K22.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-K22.jpg" width="400" alt="alt">
 
 # Wireless Controller (Optional)
