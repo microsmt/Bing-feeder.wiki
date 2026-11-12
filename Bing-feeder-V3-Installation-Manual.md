@@ -105,6 +105,10 @@ How to  replace  tape
 
 ##  Assembly of the 12/16/24mm Feeder
 
+1. The 12/16/24mm feeder and the 8mm feeder differ only in how the three parts marked with yellow arrows are installed.
+<img src="https://github.com/microsmt/picture/blob/main/V3-K7.jpg" width="800" alt="alt">
+<br> 
+
 ##  Controller and Bus PCB
 
 1.  Install magnetic slot. 
