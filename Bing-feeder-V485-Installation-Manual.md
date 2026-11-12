@@ -125,11 +125,11 @@ How to  replace  tape
 <br> 
 <br> 
 *  Solder the left terminal and connect the cable.
-<img src="https://github.com/microsmt/picture/blob/main/V485-K4.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-K4-1.jpg" width="800" alt="alt">
 <br>
 <br> 
 *  Solder the right terminal and connect the cable.
-<img src="https://github.com/microsmt/picture/blob/main/V485-K6.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-K6-1.jpg" width="800" alt="alt">
 
 ## Step 3
 1. Install short PCB.(180mm*3)
