@@ -164,7 +164,12 @@ Long press Button 2 (>3s) again: exit setting mode.
 
 
 ## Step 2 
-Connect the expansion board to 7V DC power first, then connect the USB port of ESP32-C3 to the computer. (Note: If the sequence is reversed, the ESP32-C3 will not start up; its operation indicator will stay on steadily instead of blinking slowly.)
+* Connect the expansion board to 7V DC power first, then connect the USB port of ESP32-C3 to the computer. (Note: If the sequence is reversed, the ESP32-C3 will not start up; its operation indicator will stay on steadily instead of blinking slowly.)
 <img src="https://github.com/microsmt/picture/blob/main/V485-K22.jpg" width="400" alt="alt">
 
+<br>
+<br>
+1. The control command for V485 V3 feeder is very simple. There is only one command: M600 N? F?. Where N is the address and F is the number of steps for each advance. The result of each execution will be shown on the feeder's LED display. It is completely independent and has nothing to do with the steps set via the feeder buttons. 
+2. This video shows how to set up the ESP32-C3 (MEGA2560) controller in OpenPnP. [[text](https://youtu.be/yOZyKi5iBcY)](https://youtu.be/yOZyKi5iBcY)
+<img src="https://github.com/microsmt/picture/blob/main/V485-K22.jpg" width="400" alt="alt">
 # Wireless Controller (Optional)
