@@ -171,9 +171,9 @@ Long press Button 2 (>3s) again: exit setting mode.
 2. The control command for V485 V3 feeder is very simple. There is only one command: M600 N? F?. Where N is the address and F is the number of steps for each advance. The result of each execution will be shown on the feeder's LED display. It is completely independent and has nothing to do with the steps set via the feeder buttons. 
 <br>
 <br>
-3. This video shows how to set up the controller in OpenPnP. <https://youtu.be/yOZyKi5iBcY>  .
+3. This video shows how to set up the controller in OpenPnP. https://youtu.be/yOZyKi5iBcY 
 <br>
 <br>
-4. This video shows how to set up the controller in OpenPnP.  https://youtu.be/cWXWFRQNI8M    . For OpenPnP, there is no difference between the V485 and V3 versions of the feeder — they both use the same commands.
+4. This video shows how to set up the controller in OpenPnP. https://youtu.be/cWXWFRQNI8M . For OpenPnP, there is no difference between the V485 and V3 versions of the feeder — they both use the same commands.
 
 # Wireless Controller (Optional)
