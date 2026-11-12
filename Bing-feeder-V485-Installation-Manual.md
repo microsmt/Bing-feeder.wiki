@@ -154,14 +154,11 @@ Install electronic components.
 # Operating command
 ## Step 1 
 Short press Button 1 (<1s): feeder advances once.\
-
 Long press Button 1 (>3s): LED fast blinks, enter step setting mode. Press Button 1 / 2 to increase / decrease steps.\
-
 Long press Button 1 (>3s) again: exit setting mode.
 <br>
 <br> 
-Long press Button 2 (>3s): LED fast blinks, enter address setting mode. Press Button 1 / 2 to change feeder address; address is displayed on LED display.\
-
+Long press Button 2 (>3s): LED fast blinks, enter address setting mode. Press Button 1 / 2 to change feeder address; address is displayed on LED display./
 Long press Button 2 (>3s) again: exit setting mode.
 
 
