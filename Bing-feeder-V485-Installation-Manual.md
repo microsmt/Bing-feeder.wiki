@@ -160,6 +160,7 @@ Long press Button 1 (>3s) again: exit setting mode.
 <br> 
 Long press Button 2 (>3s): LED fast blinks, enter address setting mode. Press Button 1 / 2 to change feeder address; address is displayed on LED display.\
 Long press Button 2 (>3s) again: exit setting mode.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K21.jpg" width="800" alt="alt">
 
 
 # Wireless Controller (Optional)
