@@ -117,6 +117,7 @@ Install electronic components.
 
 ##  Assembly of the 12/16/24mm Feeder
 1.Only the three parts marked by red arrows differ in installation method from the 8 mm feeder; all other parts are exactly the same.
+<br> 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K23.jpg" width="800" alt="alt">
 <br> 
 
