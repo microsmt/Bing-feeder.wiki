@@ -131,3 +131,25 @@ How to  replace  tape
 <br> 
 
 ##  Operating command
+
+## Step 1 
+Short press Button 1 (<1s): feeder advances once.\
+Long press Button 1 (>3s): LED fast blinks, enter step setting mode. Short press (less than 1 second): the sprocket alternates between advancing 1 step and 2 steps each time.
+Long press Button 1 (>3s) again: exit setting mode.
+<br>
+<br> 
+
+## Step 2 
+1. Connect the expansion board to 7V DC power first, then connect the USB port of ESP32-C3 to the computer. (Note: If the sequence is reversed, the ESP32-C3 will not start up; its operation indicator will stay on steadily instead of blinking slowly.)
+<img src="https://github.com/microsmt/picture/blob/main/V485-K22.jpg" width="400" alt="alt">
+<br>
+<br>
+2. The control command for V485 V3 feeder is very simple. There is only one command: M600 N? F?. Where N is the address and F is the number of steps for each advance. The result of each execution will be shown on the feeder's LED display. It is completely independent and has nothing to do with the steps set via the feeder buttons. 
+<br>
+<br>
+3. This video shows how to set up the controller(MEGA2560&Esp32c3) in OpenPnP.https://youtu.be/yOZyKi5iBcY 
+<br>
+<br>
+4. This video shows how to set up a  bing feeder  (V485&V3) in OpenPnP. https://youtu.be/cWXWFRQNI8M . For OpenPnP, there is no difference between the V485 and V3 versions of the feeder — they both use the same commands.
+
+# Wireless Controller (Optional)
