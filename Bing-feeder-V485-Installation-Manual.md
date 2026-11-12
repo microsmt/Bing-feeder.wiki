@@ -151,5 +151,6 @@ Install electronic components.
 *  Install the V485-8mm feeder slot — 1-bit space to avoid the protrusion at the connection point.
 <img src="https://github.com/microsmt/picture/blob/main/V485-K19.jpg" width="800" alt="alt">
 
+# Operating command
 
 # Wireless Controller (Optional)
