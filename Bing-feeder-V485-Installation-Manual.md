@@ -121,10 +121,13 @@ How to  replace  tape
 
 ## Step 2
 2. Install long PCB.
+
 *  Fix it to the bracket with double-sided tape. 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
+
 *  Solder the left terminal and connect the cable.
 <img src="https://github.com/microsmt/picture/blob/main/V485-K4.jpg" width="800" alt="alt">
+
 *  Solder the right terminal and connect the cable.
 <img src="https://github.com/microsmt/picture/blob/main/V485-K6.jpg" width="800" alt="alt">
 # Wireless Controller (Optional)
