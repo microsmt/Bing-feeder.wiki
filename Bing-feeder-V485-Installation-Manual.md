@@ -58,41 +58,35 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-1-2.jpg" width="800" alt="alt">
 
 <img src="https://github.com/microsmt/picture/raw/main/V485-20261021-800-11-2.jpg" width="800" alt="alt">
-<br>
-<br>
+## Step 2
 2. Install the  feed N30 motor.
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261021-800-10.1.jpg" width="800" alt="alt">
-<br> 
-
-
+## Step 3
 3. Install the sprocket.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-4-1.jpg" width="800" alt="alt">
-<br> 
-
+## Step 4
 4. Install the 55T and  18T gear.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-30.jpg" width="800" alt="alt">
-<br> 
-
+## Step 5
 5. Install the tape cover.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-31.jpg" width="800" alt="alt">
 <br> 
 How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-33.jpg" width="800" alt="alt">
-<br> 
+## Step 6
 6. Install the Switching trigger.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-34.jpg" width="800" alt="alt">
-<br> 
-
+## Step 7
 7. Start assembling the film peeler.
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-35.jpg" width="800" alt="alt">
 <br>
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-36.jpg" width="800" alt="alt">
-<br>
+## Step 8
 8. Install the spool-hook-A.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-37.jpg" width="800" alt="alt">
-<br> 
+## Step 9 
 9. Install the magnets.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-38.jpg" width="800" alt="alt">
 <br> 
