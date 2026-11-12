@@ -107,7 +107,7 @@ Install electronic components.
 
 ## Step 2
 1.wire connection.
-<img src="https://github.com/microsmt/picture/blob/main/V485-K15.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-40.jpg" width="800" alt="alt">
 <br> 
 
 2. Cable routing.
