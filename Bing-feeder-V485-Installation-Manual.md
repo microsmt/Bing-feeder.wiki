@@ -173,5 +173,7 @@ Long press Button 2 (>3s) again: exit setting mode.
 <br>
 <br>
 2. This video shows how to set up the ESP32-C3 (MEGA2560) controller in OpenPnP. (https://youtu.be/yOZyKi5iBcY)](https://youtu.be/yOZyKi5iBcY)
+
 <img src="https://github.com/microsmt/picture/blob/main/V485-K22.jpg" width="400" alt="alt">
+
 # Wireless Controller (Optional)
