@@ -174,7 +174,7 @@ Long press Button 2 (>3s) again: exit setting mode.
 2. The control command for V485 V3 feeder is very simple. There is only one command: M600 N? F?. Where N is the address and F is the number of steps for each advance. The result of each execution will be shown on the feeder's LED display. It is completely independent and has nothing to do with the steps set via the feeder buttons. 
 <br>
 <br>
-3. This video shows how to set up the controller(MEGA2560&Esp32c3) in OpenPnP.https://youtu.be/yOZyKi5iBcY.  [set up the controller](https://youtu.be/yOZyKi5iBcY)
+3. This video shows how to set up the controller(MEGA2560&Esp32c3) in OpenPnP.    https://youtu.be/yOZyKi5iBcY. 
 <br>
 <br>
 4. This video shows how to set up a  bing feeder  (V485&V3) in OpenPnP. https://youtu.be/cWXWFRQNI8M . 
