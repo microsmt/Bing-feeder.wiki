@@ -111,6 +111,7 @@ Install electronic components.
 <br> 
 
 2. Cable routing.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K15.jpg" width="800" alt="alt">
 <img src="https://github.com/microsmt/picture/blob/main/V485-K16.jpg" width="800" alt="alt">
 <br> 
 
