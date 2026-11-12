@@ -119,7 +119,7 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-K1-2.jpg" width="800" alt="alt">
 
 ## Step 2
-2. Install long PCB.\
+2. Install long PCB.
 *  Fix it to the bracket with double-sided tape. 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
 <br> 
