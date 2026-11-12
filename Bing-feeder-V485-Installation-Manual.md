@@ -120,7 +120,7 @@ How to  replace  tape
 
 ## Step 2
 1. Install long PCB.(480mm)
-*  Fix it to the bracket with double-sided tape. 
+*  Fix it to the bracket with double-sided tape. (The 120Ω resistor does not need to be installed)
 <img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
 <br> 
 <br> 
@@ -133,7 +133,7 @@ How to  replace  tape
 
 ## Step 3
 1. Install short PCB.(180mm*3)
-*  Since the 480mm-long PCB can only be shipped together with the PNPV3 and cannot be shipped separately, if you purchase the V485 feeder upgrade kit separately, you will receive 6 pieces of 180mm-long PCB, and then you need to connect them into 2 pieces of 480mm-long PCB.
+*  Since the 480mm-long PCB can only be shipped together with the PNPV3 and cannot be shipped separately, if you purchase the V485 feeder upgrade kit separately, you will receive 6 pieces of 180mm-long PCB, and then you need to connect them into 2 pieces of 480mm-long PCB. (The 120Ω resistor does not need to be installed)
 
 *  Method 1: Connect the PCBs directly with solder.
 <img src="https://github.com/microsmt/picture/blob/main/V485-K8.jpg" width="800" alt="alt">
