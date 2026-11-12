@@ -119,7 +119,20 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-K1-2.jpg" width="800" alt="alt">
 
 ## Step 2
-2. Install long PCB.
+1. Install long PCB.(480mm)
+*  Fix it to the bracket with double-sided tape. 
+<img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
+<br> 
+<br> 
+*  Solder the left terminal and connect the cable.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K4.jpg" width="800" alt="alt">
+<br>
+<br> 
+*  Solder the right terminal and connect the cable.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K6.jpg" width="800" alt="alt">
+
+## Step 3
+1. Install short PCB.(180mm*3)
 *  Fix it to the bracket with double-sided tape. 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
 <br> 
