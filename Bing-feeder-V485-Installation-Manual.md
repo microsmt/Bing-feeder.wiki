@@ -131,4 +131,5 @@ How to  replace  tape
 <br> 
 *  Solder the right terminal and connect the cable.
 <img src="https://github.com/microsmt/picture/blob/main/V485-K6.jpg" width="800" alt="alt">
+
 # Wireless Controller (Optional)
