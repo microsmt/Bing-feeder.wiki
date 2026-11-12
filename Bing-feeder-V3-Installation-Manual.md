@@ -133,14 +133,14 @@ How to  replace  tape
 ##  Operating command
 
 ## Step 1 
-1. 8mm  feeder
+1. 8mm  feeder\
 Short press Button 1 (<1s): feeder advances once.\
 Long press Button 1 (>3s): LED fast blinks, enter step setting mode. Short press (less than 1 second): the sprocket alternates between advancing 1 step and 2 steps each time.\
 Long press Button 1 (>3s) again: exit setting mode.
 <br>
 <br> 
 
-2. 12/16/24mm  feeder 
+2. 12/16/24mm  feeder \
 Short press Button 1 (<1s): Can cycle the number of steps the sprocket moves forward from 1 to 8. This adapts to tapes with different pitches.
 <br>
 <br> 
