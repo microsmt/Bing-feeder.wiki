@@ -103,21 +103,22 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2635.jpg" width="800" alt="alt">
 <br> 
 
-##  Assembly of the `12/16/24mm Feeder
-## Electrical connection  12mm
+##  Assembly of the 12/16/24mm Feeder
 
 ##  Controller and Bus PCB
-## Electrical connection  12mm
 
 1.  Install magnetic slot. 
+
 <img src="https://github.com/microsmt/picture/blob/main/V3-K1.jpg" width="800" alt="alt">
 <br> 
 
 2. Install  Busbar PCB. 
+
 <img src="https://github.com/microsmt/picture/blob/main/V3-K2.jpg" width="800" alt="alt">
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V3-K3.jpg" width="800" alt="alt">
 
 3. Connect the feeder controller and Busbar PCB.
+
 <img src="https://github.com/microsmt/picture/blob/main/V3-K4.jpg" width="800" alt="alt">
 <br> 
