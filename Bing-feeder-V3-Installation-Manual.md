@@ -113,7 +113,11 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V3-K1.jpg" width="800" alt="alt">
 <br> 
 
-2. wire connection.
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2635.jpg" width="800" alt="alt">
+2. Install  Busbar PCB. 
+<img src="https://github.com/microsmt/picture/blob/main/V3-K2.jpg" width="800" alt="alt">
 <br> 
+<img src="https://github.com/microsmt/picture/blob/main/V3-K3.jpg" width="800" alt="alt">
 
+2. Install  Busbar PCB. 
+<img src="https://github.com/microsmt/picture/blob/main/V3-K3.jpg" width="800" alt="alt">
+<br> 
