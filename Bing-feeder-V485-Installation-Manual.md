@@ -70,7 +70,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 
 ## Step 4
 4. Install the 55T and  18T gear.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-30.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-30-8.jpg" width="800" alt="alt">
 
 ## Step 5
 5. Install the tape cover.
