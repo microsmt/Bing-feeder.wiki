@@ -140,9 +140,7 @@ Long press Button 1 (>3s) again: exit setting mode.
 <br> 
 
 ## Step 2 
-
-1. This video shows how to set up the controller(MEGA2560&Esp32c3) in OpenPnP.https://youtu.be/yOZyKi5iBcY 
+1. This video shows how to set up the controller(MEGA2560) in OpenPnP.https://youtu.be/yOZyKi5iBcY 
 <br>
-<br>
-2. This video shows how to set up a  bing feeder  (V485&V3) in OpenPnP. https://youtu.be/cWXWFRQNI8M 
+2. This video shows how to set up a  bing feeder  in OpenPnP. https://youtu.be/cWXWFRQNI8M 
 <br>
