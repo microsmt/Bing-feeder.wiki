@@ -121,8 +121,9 @@ How to  replace  tape
 
 ## Step 2
 2. Install long PCB.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
+<br> 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K4.jpg" width="800" alt="alt">
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K6.jpg" width="800" alt="alt">
-<br> 
 # Wireless Controller (Optional)
