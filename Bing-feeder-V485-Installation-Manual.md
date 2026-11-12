@@ -114,15 +114,13 @@ How to  replace  tape
 ## Electrical connection  12mm
 
 # Controller and Bus PCB
-
 ## Step 1 
 1. Install V485 feeder controller.
 <img src="https://github.com/microsmt/picture/blob/main/V485-K1-2.jpg" width="800" alt="alt">
 
 ## Step 2
 2. Install long PCB.
-<br> 
-<br> 
+<br>  
 *  Fix it to the bracket with double-sided tape. 
 <img src="https://github.com/microsmt/picture/blob/main/V485-K3.jpg" width="800" alt="alt">
 <br> 
