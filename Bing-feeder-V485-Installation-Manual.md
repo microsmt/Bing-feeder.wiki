@@ -120,7 +120,9 @@ How to  replace  tape
 <img src="https://github.com/microsmt/picture/blob/main/V485-K1-2.jpg" width="800" alt="alt">
 
 ## Step 2
-2. wire connection.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-41.jpg" width="800" alt="alt">
+2. Install long PCB.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K4.jpg" width="800" alt="alt">
+<br> 
+<img src="https://github.com/microsmt/picture/blob/main/V485-K6.jpg" width="800" alt="alt">
 <br> 
 # Wireless Controller (Optional)
