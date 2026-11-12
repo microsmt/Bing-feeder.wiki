@@ -108,21 +108,17 @@ How to  replace  tape
 ##  Controller and Bus PCB
 
 1.  Install magnetic slot. 
-<br> 
-<br> 
+
 <img src="https://github.com/microsmt/picture/blob/main/V3-K1.jpg" width="800" alt="alt">
 <br> 
 
 2. Install  Busbar PCB. 
-<br> 
-<br> 
+
 <img src="https://github.com/microsmt/picture/blob/main/V3-K2.jpg" width="800" alt="alt">
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V3-K3.jpg" width="800" alt="alt">
 
 3. Connect the feeder controller and Busbar PCB.
-<br> 
-<br> 
 <img src="https://github.com/microsmt/picture/blob/main/V3-K4.jpg" width="800" alt="alt">
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V3-K5.jpg" width="800" alt="alt">
