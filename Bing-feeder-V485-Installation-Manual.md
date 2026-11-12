@@ -53,7 +53,7 @@ Bing Feeder V485 is an enhanced version of V3, Here are the changes from the V3 
 
 # Assembly
 ## Assembly of the 8mm Feeder
-<br>
+## Step 1  
 1. Start assembling the spring platform. 
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-1-2.jpg" width="800" alt="alt">
 
