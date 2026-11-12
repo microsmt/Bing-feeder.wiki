@@ -122,3 +122,7 @@ How to  replace  tape
 
 <img src="https://github.com/microsmt/picture/blob/main/V3-K4.jpg" width="800" alt="alt">
 <br> 
+<img src="https://github.com/microsmt/picture/blob/main/V3-K5.jpg" width="800" alt="alt">
+<br> 
+<img src="https://github.com/microsmt/picture/blob/main/V3-K6.jpg" width="800" alt="alt">
+<br> 
