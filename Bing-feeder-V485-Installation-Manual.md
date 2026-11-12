@@ -102,12 +102,16 @@ How to  replace  tape
 ## Electrical connection  8mm
 
 ## Step 1 
-1. Install electronic components.
+Install electronic components.
 <img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-39.jpg" width="800" alt="alt">
 
 ## Step 2
-2. wire connection.
-<img src="https://github.com/microsmt/picture/blob/main/V485-20261025-800-41.jpg" width="800" alt="alt">
+1.wire connection.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K15.jpg" width="800" alt="alt">
+<br> 
+
+2. Cable routing.
+<img src="https://github.com/microsmt/picture/blob/main/V485-K16.jpg" width="800" alt="alt">
 <br> 
 
 ##  Assembly of the 12/16/24mm Feeder
