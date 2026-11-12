@@ -118,6 +118,6 @@ How to  replace  tape
 <br> 
 <img src="https://github.com/microsmt/picture/blob/main/V3-K3.jpg" width="800" alt="alt">
 
-2. Install  Busbar PCB. 
-<img src="https://github.com/microsmt/picture/blob/main/V3-K3.jpg" width="800" alt="alt">
+3. Connect the feeder controller and Busbar PCB.
+<img src="https://github.com/microsmt/picture/blob/main/V3-K4.jpg" width="800" alt="alt">
 <br> 
