@@ -106,4 +106,14 @@ How to  replace  tape
 ##  Assembly of the `12/16/24mm Feeder
 ## Electrical connection  12mm
 
+##  Controller and Bus PCB
+## Electrical connection  12mm
+
+1.  Install magnetic slot. 
+<img src="https://github.com/microsmt/picture/blob/main/V3-K1.jpg" width="800" alt="alt">
+<br> 
+
+2. wire connection.
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2635.jpg" width="800" alt="alt">
+<br> 
 
