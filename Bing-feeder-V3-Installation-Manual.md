@@ -66,7 +66,9 @@
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2624.jpg" width="800" alt="alt">
 <br> 
 
-4. Install the 55T and  18T gear.(Adding solid or liquid lubricant to the worm and bronze gear can significantly reduce noise and extend service life. <br> 
+4. Install the 55T and  18T gear.(Adding solid or liquid lubricant to the worm and bronze gear can significantly reduce noise and extend service life. 
+
+<br> 
 Note: The raised face (side A) of the 55T gear needs to match the one in the image to reduce the friction between it and the cover plate. For the 12/16/24mm feeders, this issue does not exist.
 <img src="https://github.com/microsmt/picture/blob/main/V3-800-2625-1216.jpg" width="800" alt="alt">
 <br> 
