@@ -67,7 +67,7 @@
 <br> 
 
 4. Install the 55T and  18T gear.(Adding solid or liquid lubricant to the worm and bronze gear can significantly reduce noise and extend service life.)
-<img src="https://github.com/microsmt/picture/blob/main/V3-800-2625.jpg" width="800" alt="alt">
+<img src="https://github.com/microsmt/picture/blob/main/V3-800-2625-1216.jpg" width="800" alt="alt">
 <br> 
 
 5. Install the tape cover.
